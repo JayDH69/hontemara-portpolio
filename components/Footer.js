@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-stone-200 px-5 py-10 sm:px-8 lg:px-12 dark:border-stone-800">
+    <footer className="border-t border-stone-200 px-5 py-10 sm:px-8 lg:px-12 dark:border-violet-400/10 dark:bg-[#070913]/45">
       <div className="mx-auto flex max-w-7xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
         <Link href="/" className="text-xl font-black tracking-tight transition-transform duration-300 hover:-translate-y-1">
           JH<span className="text-lime-600 dark:text-lime-300">.</span>

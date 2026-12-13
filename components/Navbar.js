@@ -19,7 +19,7 @@ export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-stone-200 bg-stone-50/95 backdrop-blur dark:border-stone-800 dark:bg-stone-950/95">
+    <header className="sticky top-0 z-50 border-b border-stone-200 bg-stone-50/95 backdrop-blur transition-colors duration-700 dark:border-violet-400/10 dark:bg-[#070913]/85">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12" aria-label="Main navigation">
         <Link href="/" className="text-xl font-black tracking-tight transition-transform duration-300 hover:-rotate-3 motion-safe:active:scale-95" aria-label="Jhepy Hontemara home">
           JH<span className="text-lime-600 dark:text-lime-300">.</span>
@@ -53,7 +53,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={toggleTheme}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-stone-300 text-xs transition-all duration-500 hover:rotate-180 hover:bg-lime-200 active:scale-90 dark:border-stone-700 dark:hover:bg-lime-900"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-stone-300 text-xs transition-all duration-500 hover:rotate-180 hover:bg-lime-200 active:scale-90 dark:border-violet-300/20 dark:bg-violet-400/[0.04] dark:hover:border-cyan-300/50 dark:hover:bg-cyan-400/10"
             aria-label={`Switch to ${theme === "light" ? "dark" : "light"} theme`}
           >
             {theme === "light" ? "Dark" : "Light"}
