@@ -1,0 +1,24 @@
+export default function ProjectCard({ project }) {
+  return (
+    <article className="group border-b border-stone-200 pb-5 dark:border-stone-800">
+      <div className="mb-5 aspect-[4/3] overflow-hidden rounded-sm bg-gradient-to-br from-lime-200 via-stone-200 to-orange-200 p-6 transition group-hover:scale-[1.01] dark:from-lime-900 dark:via-stone-800 dark:to-orange-950">
+        <div className="flex h-full flex-col justify-between border border-stone-950/20 p-5 dark:border-white/20">
+          <span className="text-xs font-bold uppercase tracking-[0.16em]">{project.category}</span>
+          <h3 className="text-4xl font-semibold tracking-[-0.06em]">{project.title}</h3>
+        </div>
+      </div>
+      <p className="text-sm leading-6 text-stone-600 dark:text-stone-300">{project.description}</p>
+      <ul className="mt-4 flex flex-wrap gap-2" aria-label={`${project.title} technologies`}>
+        {project.techStack.map((technology) => (
+          <li key={technology} className="rounded-full border border-stone-300 px-3 py-1 text-xs dark:border-stone-700">
+            {technology}
+          </li>
+        ))}
+      </ul>
+      <div className="mt-5 flex gap-5 text-sm font-semibold">
+        <a href={project.live} target="_blank" rel="noreferrer" className="underline underline-offset-4">Live project</a>
+        <a href={project.github} target="_blank" rel="noreferrer" className="underline underline-offset-4">GitHub</a>
+      </div>
+    </article>
+  );
+}
