@@ -1,8 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import SectionTitle from "../components/SectionTitle";
-import ProjectCard from "../components/ProjectCard";
-import { projects } from "../data/projects";
 
 export default function Home() {
   return (
@@ -57,13 +55,14 @@ export default function Home() {
       <section className="mx-auto max-w-7xl border-t border-stone-200 px-5 py-20 sm:px-8 lg:px-12 dark:border-stone-800">
         <SectionTitle
           eyebrow="Selected work"
-          title="A few recent projects"
-          description="Brand systems, editorial experiences, and useful digital products."
+          title="Projects"
+          description="A collection of current and future work."
         />
-        <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {projects.slice(0, 3).map((project) => (
-            <ProjectCard project={project} key={project.id} />
-          ))}
+        <div className="mt-10 rounded-2xl border border-dashed border-stone-300 px-6 py-16 text-center dark:border-violet-400/20">
+          <p className="text-2xl font-semibold tracking-tight">No projects yet</p>
+          <p className="mt-2 text-sm text-stone-500 dark:text-stone-400">
+            New work is coming soon.
+          </p>
         </div>
       </section>
     </main>
