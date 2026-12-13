@@ -34,9 +34,9 @@ export default function SkillsPage() {
 
       <section className="mt-16 grid gap-8 border-t border-stone-200 pt-10 md:grid-cols-3 dark:border-stone-800">
         {[
-          ["Experience", "3+ years", "Freelance and team-based creative projects"],
+          ["Experience", "1 year", "Freelance and team-based creative projects"],
           ["Focus", "Digital products", "Accessible, responsive, and maintainable interfaces"],
-          ["Location", "Copenhagen", "Open to remote collaboration"],
+          ["Location", "Davao City", "Open to remote collaboration"],
         ].map(([label, value, detail]) => (
           <article key={label}>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-stone-500">{label}</p>

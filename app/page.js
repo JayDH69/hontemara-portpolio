@@ -16,7 +16,7 @@ export default function Home() {
           <h1 className="max-w-5xl text-6xl font-semibold leading-[0.88] tracking-[-0.06em] transition-all duration-700 hover:tracking-[-0.04em] sm:text-8xl lg:text-[132px]">
             I make digital
             <br />
-            experiences <span className="text-lime-600 dark:bg-gradient-to-r dark:from-violet-300 dark:via-fuchsia-300 dark:to-cyan-300 dark:bg-clip-text dark:text-transparent">matter.</span>
+            experiences <span className="text-lime-600 dark:text-violet-300">matter.</span>
           </h1>
         </div>
 
@@ -31,8 +31,7 @@ export default function Home() {
               priority
             />
             <p className="max-w-sm text-base leading-7 text-stone-600 dark:text-stone-300">
-              Based in Copenhagen. Helping ambitious brands find clarity,
-              character, and a place in the world.
+              I&apos;m Jhepy Hontemara, a student and aspiring designer and developer based in Davao City, Philippines. I have a passion for creating digital experiences that are both functional and visually appealing.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
