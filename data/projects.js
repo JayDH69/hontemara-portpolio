@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    id: "northline",
+    title: "Northline",
+    category: "Web",
+    description: "A digital flagship for a modern outdoor collective.",
+    techStack: ["Next.js", "Tailwind CSS", "Framer Motion"],
+    github: "https://github.com/",
+    live: "https://vercel.com/",
+  },
+  {
+    id: "serein",
+    title: "Serein",
+    category: "Branding",
+    description: "A calm, considered identity for a slow-living brand.",
+    techStack: ["Figma", "React", "Accessibility"],
+    github: "https://github.com/",
+    live: "https://vercel.com/",
+  },
+  {
+    id: "forma",
+    title: "Forma",
+    category: "Product",
+    description: "A bold campaign and commerce experience built around movement.",
+    techStack: ["JavaScript", "Next.js", "CMS"],
+    github: "https://github.com/",
+    live: "https://vercel.com/",
+  },
+  {
+    id: "field-notes",
+    title: "Field Notes",
+    category: "Editorial",
+    description: "An independent publication focused on craft and place.",
+    techStack: ["React", "Markdown", "Tailwind CSS"],
+    github: "https://github.com/",
+    live: "https://vercel.com/",
+  },
+];
