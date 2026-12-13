@@ -20,7 +20,7 @@ export default function SkillsPage() {
         <a
           href="/jhepy-hontemara-resume.txt"
           download
-          className="rounded-full bg-stone-950 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:rotate-1 hover:bg-lime-400 hover:text-stone-950 active:scale-95 dark:bg-lime-300 dark:text-stone-950"
+          className="rounded-full bg-stone-950 px-5 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-lime-400 hover:text-stone-950 active:scale-[0.98] dark:bg-lime-300 dark:text-stone-950"
         >
           Download resume
         </a>

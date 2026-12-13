@@ -12,7 +12,7 @@ export default function AboutPage() {
 
       <section className="mt-12 grid gap-12 lg:grid-cols-[1.4fr_1fr]">
         <div>
-          <p className="max-w-3xl text-2xl leading-relaxed tracking-[-0.02em] transition-all duration-700 hover:translate-x-2 sm:text-3xl">
+          <p className="max-w-3xl text-2xl leading-relaxed tracking-[-0.02em] sm:text-3xl">
             I&apos;m Jhepy Hontemara, a student and aspiring designer and developer based in Davao City, Philippines. I have a passion for creating digital experiences that are both functional and visually appealing.
           </p>
           <p className="mt-8 max-w-2xl text-base leading-7 text-stone-600 dark:text-stone-300">

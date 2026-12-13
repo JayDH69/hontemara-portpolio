@@ -7,7 +7,7 @@ export default function PageReveal({ children }) {
   return (
     <div
       key={pathname}
-      className="motion-safe:animate-[page-in_700ms_ease-out]"
+      className="motion-safe:animate-[page-in_300ms_ease-out]"
     >
       {children}
     </div>
