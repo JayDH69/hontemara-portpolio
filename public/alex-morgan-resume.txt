@@ -1,0 +1,23 @@
+ALEX MORGAN
+Designer & Creative Developer
+
+PROFILE
+Product-minded designer and frontend developer creating clear, accessible
+and memorable digital experiences.
+
+EDUCATION
+Copenhagen School of Design
+Bachelor of Arts, Digital Design, 2022-2026
+
+SKILLS
+JavaScript, React, Next.js, Tailwind CSS, Git, GitHub, Figma,
+Responsive Design, UX Research, Accessibility
+
+EXPERIENCE
+Independent Designer and Developer, 2023-present
+- Designed and developed responsive portfolio and campaign experiences.
+- Built reusable interface systems and accessible component libraries.
+- Collaborated directly with founders and creative teams.
+
+CONTACT
+hello@alexmorgan.design
