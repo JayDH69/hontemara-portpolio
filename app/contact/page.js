@@ -42,7 +42,7 @@ export default function ContactPage() {
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-stone-500">Email</p>
           <a className="mt-3 block text-xl font-semibold underline underline-offset-4" href="mailto:hello@jhepyhontemara.design">
-            hello@jhepyhontemara.design
+            jhepy.hontemara@hcdc.edu.ph
           </a>
           <p className="mt-10 text-sm leading-6 text-stone-600 dark:text-stone-300">
             Available for freelance projects and thoughtful collaborations.
@@ -56,7 +56,7 @@ export default function ContactPage() {
               name="name"
               value={form.name}
               onChange={handleChange}
-              className="rounded-lg border border-stone-300 bg-transparent px-4 py-3 font-normal outline-none focus:border-lime-600 dark:border-stone-700"
+              className="rounded-lg border border-stone-300 bg-transparent px-4 py-3 font-normal outline-none transition-all duration-300 focus:-translate-y-0.5 focus:border-lime-600 focus:shadow-lg focus:shadow-lime-500/10 dark:border-stone-700"
               placeholder="Your name"
             />
           </label>
@@ -67,7 +67,7 @@ export default function ContactPage() {
               name="email"
               value={form.email}
               onChange={handleChange}
-              className="rounded-lg border border-stone-300 bg-transparent px-4 py-3 font-normal outline-none focus:border-lime-600 dark:border-stone-700"
+              className="rounded-lg border border-stone-300 bg-transparent px-4 py-3 font-normal outline-none transition-all duration-300 focus:-translate-y-0.5 focus:border-lime-600 focus:shadow-lg focus:shadow-lime-500/10 dark:border-stone-700"
               placeholder="you@example.com"
             />
           </label>
@@ -78,13 +78,13 @@ export default function ContactPage() {
               value={form.message}
               onChange={handleChange}
               rows={6}
-              className="resize-y rounded-lg border border-stone-300 bg-transparent px-4 py-3 font-normal outline-none focus:border-lime-600 dark:border-stone-700"
+              className="resize-y rounded-lg border border-stone-300 bg-transparent px-4 py-3 font-normal outline-none transition-all duration-300 focus:-translate-y-0.5 focus:border-lime-600 focus:shadow-lg focus:shadow-lime-500/10 dark:border-stone-700"
               placeholder="Tell me about your project..."
             />
           </label>
           <button
             type="submit"
-            className="w-fit rounded-full bg-stone-950 px-6 py-3 text-sm font-semibold text-white transition hover:bg-lime-400 hover:text-stone-950 dark:bg-lime-300 dark:text-stone-950"
+            className="w-fit rounded-full bg-stone-950 px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:rotate-1 hover:bg-lime-400 hover:text-stone-950 active:scale-95 dark:bg-lime-300 dark:text-stone-950"
           >
             Send message
           </button>

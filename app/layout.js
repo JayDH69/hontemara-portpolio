@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ThemeProvider from "../components/ThemeProvider";
+import PageReveal from "../components/PageReveal";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,7 +29,9 @@ export default function RootLayout({ children }) {
       <body className="min-h-screen bg-stone-50 text-stone-950 transition-colors dark:bg-stone-950 dark:text-stone-50">
         <ThemeProvider>
           <Navbar />
-          <div className="min-h-[70vh]">{children}</div>
+          <PageReveal>
+            <div className="min-h-[70vh]">{children}</div>
+          </PageReveal>
           <Footer />
         </ThemeProvider>
       </body>

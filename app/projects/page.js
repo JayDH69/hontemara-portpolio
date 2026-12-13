@@ -28,7 +28,7 @@ export default function ProjectsPage() {
             key={item}
             type="button"
             onClick={() => setCategory(item)}
-            className={`rounded-full border px-4 py-2 text-sm transition ${
+            className={`rounded-full border px-4 py-2 text-sm transition-all duration-300 hover:-translate-y-1 active:scale-95 ${
               category === item
                 ? "border-stone-950 bg-stone-950 text-white dark:border-lime-300 dark:bg-lime-300 dark:text-stone-950"
                 : "border-stone-300 hover:border-stone-950 dark:border-stone-700"

@@ -12,7 +12,7 @@ export default function AboutPage() {
 
       <section className="mt-12 grid gap-12 lg:grid-cols-[1.4fr_1fr]">
         <div>
-          <p className="max-w-3xl text-2xl leading-relaxed tracking-[-0.02em] sm:text-3xl">
+          <p className="max-w-3xl text-2xl leading-relaxed tracking-[-0.02em] transition-all duration-700 hover:translate-x-2 sm:text-3xl">
             I&apos;m Jhepy Hontemara, a designer and creative developer focused on
             building clear, inclusive, and memorable digital experiences.
           </p>
