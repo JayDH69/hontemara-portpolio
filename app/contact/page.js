@@ -41,8 +41,8 @@ export default function ContactPage() {
       <div className="mt-12 grid gap-12 md:grid-cols-[1fr_1.4fr]">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-stone-500">Email</p>
-          <a className="mt-3 block text-xl font-semibold underline underline-offset-4" href="mailto:hello@alexmorgan.design">
-            hello@alexmorgan.design
+          <a className="mt-3 block text-xl font-semibold underline underline-offset-4" href="mailto:hello@jhepyhontemara.design">
+            hello@jhepyhontemara.design
           </a>
           <p className="mt-10 text-sm leading-6 text-stone-600 dark:text-stone-300">
             Available for freelance projects and thoughtful collaborations.

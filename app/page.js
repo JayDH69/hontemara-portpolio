@@ -23,7 +23,7 @@ export default function Home() {
           <div className="flex items-center gap-5">
             <Image
               src="/avatar.svg"
-              alt="Portrait illustration of Alex Morgan"
+              alt="Portrait illustration of Jhepy Hontemara"
               width={72}
               height={72}
               className="rounded-full border border-stone-300 dark:border-stone-700"

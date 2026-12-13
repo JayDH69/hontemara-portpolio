@@ -21,8 +21,8 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-stone-200 bg-stone-50/95 backdrop-blur dark:border-stone-800 dark:bg-stone-950/95">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12" aria-label="Main navigation">
-        <Link href="/" className="text-xl font-black tracking-tight" aria-label="Alex Morgan home">
-          AM<span className="text-lime-600 dark:text-lime-300">.</span>
+        <Link href="/" className="text-xl font-black tracking-tight" aria-label="Jhepy Hontemara home">
+          JH<span className="text-lime-600 dark:text-lime-300">.</span>
         </Link>
 
         <button

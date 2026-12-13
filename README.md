@@ -1,4 +1,4 @@
-# Alex Morgan Portfolio
+# Jhepy Hontemara Portfolio
 
 A responsive personal portfolio built with Next.js App Router, JavaScript, React,
 and Tailwind CSS.

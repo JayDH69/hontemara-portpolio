@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Alex Morgan | Designer & Developer",
-  description: "Portfolio of Alex Morgan, an independent designer and creative developer.",
+  title: "Jhepy Hontemara | Designer & Developer",
+  description: "Portfolio of Jhepy Hontemara, an independent designer and creative developer.",
 };
 
 export default function RootLayout({ children }) {

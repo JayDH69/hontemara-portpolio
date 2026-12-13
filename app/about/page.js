@@ -1,8 +1,8 @@
 import SectionTitle from "../../components/SectionTitle";
 
 export const metadata = {
-  title: "About | Alex Morgan",
-  description: "Biography, education, skills, and career goals for Alex Morgan.",
+  title: "About | Jhepy Hontemara",
+  description: "Biography, education, skills, and career goals for Jhepy Hontemara.",
 };
 
 export default function AboutPage() {
@@ -13,7 +13,7 @@ export default function AboutPage() {
       <section className="mt-12 grid gap-12 lg:grid-cols-[1.4fr_1fr]">
         <div>
           <p className="max-w-3xl text-2xl leading-relaxed tracking-[-0.02em] sm:text-3xl">
-            I&apos;m Alex Morgan, a designer and creative developer focused on
+            I&apos;m Jhepy Hontemara, a designer and creative developer focused on
             building clear, inclusive, and memorable digital experiences.
           </p>
           <p className="mt-8 max-w-2xl text-base leading-7 text-stone-600 dark:text-stone-300">

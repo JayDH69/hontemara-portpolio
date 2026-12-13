@@ -3,7 +3,7 @@ import SkillBadge from "../../components/SkillBadge";
 import { skills } from "../../data/skills";
 
 export const metadata = {
-  title: "Skills & Resume | Alex Morgan",
+  title: "Skills & Resume | Jhepy Hontemara",
   description: "Technical skills, design strengths, tools, and resume.",
 };
 
@@ -18,7 +18,7 @@ export default function SkillsPage() {
 
       <div className="mt-10 flex justify-end">
         <a
-          href="/alex-morgan-resume.txt"
+          href="/jhepy-hontemara-resume.txt"
           download
           className="rounded-full bg-stone-950 px-5 py-3 text-sm font-semibold text-white dark:bg-lime-300 dark:text-stone-950"
         >
